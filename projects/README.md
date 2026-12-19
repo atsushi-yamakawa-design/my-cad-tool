@@ -10,3 +10,4 @@
 |---|---|---|
 | `shoehorn_stand.py` | 靴べら立て（3Dプリント） | `designs/shoehorn_stand.json` |
 | `sea.py` | プロト・sea：紙のループを2本のローラーで回して窓から見せる箱（キット `sea_box` ＋ローラー・紙・窓板・天板） | `designs/sea.json` |
+| `trash_lid.py` | ゴミ箱の蓋：ドーナツ形の板を半分ずつ切ってパズルの継ぎ目でつなぐ（`trash_lid_half` を2枚） | `designs/trash_lid.json` |

@@ -32,6 +32,12 @@ t = 5.0
 kerf = 0.20
 color = "#7fbfe6"
 
+[materials.basswood3]
+label = "バスウッド合板 3mm"
+t = 3.0
+kerf = 0.20  # 仮の値（未実測）
+color = "#e8d5b0"
+
 # ---- 3Dプリント ----
 # 3Dプリント部品の材料（filament パラメータで選ぶ）。color は 3D表示の色
 [filaments.pla]
