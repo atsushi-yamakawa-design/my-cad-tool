@@ -2,6 +2,8 @@
   "version": 1, "units": "mm", "up": "Z", "name": "trash_lid",
   "parts": [
     {"id": "half_a", "type": "trash_lid_half", "params": {"mat": "basswood3"}, "pos": [0, 0, 0], "rot": [0, 0, 0]},
-    {"id": "half_b", "type": "trash_lid_half", "params": {"mat": "basswood3"}, "pos": [0, 0, 0], "rot": [0, 0, 180]}
+    {"id": "half_b", "type": "trash_lid_half", "params": {"mat": "basswood3"}, "pos": [0, 0, 0], "rot": [0, 0, 180]},
+    {"id": "ring_a", "type": "trash_lid_ring_half", "params": {"mat": "basswood3"}, "pos": [0, 0, -3], "rot": [0, 0, 90]},
+    {"id": "ring_b", "type": "trash_lid_ring_half", "params": {"mat": "basswood3"}, "pos": [0, 0, -3], "rot": [0, 0, 270]}
   ]
 }
